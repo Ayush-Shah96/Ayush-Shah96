@@ -1,13 +1,13 @@
-cat << 'EOF' > README.md
+
 # 👋 Hi, Welcome to My GitHub!
 
 ## 🚀 I'm Ayush Shah  
-### <i>Python Developer | AI • ML • Deep Learning • Generative AI</i>
+### <i>Python Developer • AI • ML • Deep Learning • Generative AI</i>
 
 ---
 
 ## 🌟 About Me
-I'm a passionate Python developer specializing in Artificial Intelligence, Machine Learning, Deep Learning, and Generative AI.
+I'm a passionate Python developer specializing in Backend Development. Artificial Intelligence, Machine Learning, Deep Learning, and Generative AI.
 
 I focus on building intelligent, scalable backend systems and data-driven applications that solve real-world problems. With a strong foundation in both software engineering and AI research, I enjoy transforming complex data into meaningful insights and impactful solutions.
 
@@ -17,27 +17,56 @@ I focus on building intelligent, scalable backend systems and data-driven applic
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages
-Python • Java  
+<table>
+  <tr>
+    <td><b>💻 Languages</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=python,java" height="40"/>
+    </td>
+  </tr>
 
-### 🌐 Web Development  
-HTML • CSS • React • Node.js • Django • FastAPI • Flask  
+  <tr>
+    <td><b>🌐 Backend Development </b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,django,fastapi,flask," height="40"/>
+    </td>
+  </tr>
 
-### 🗄️ Databases  
-MySQL • PostgreSQL • MongoDB  
+  <tr>
+    <td><b>🗄️ Databases</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb" height="40"/>
+    </td>
+  </tr>
 
-### ⚙️ DevOps & Cloud  
-Docker • Kubernetes • AWS • GitHub Actions  
+  <tr>
+    <td><b>⚙️ DevOps & Cloud</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions" height="40"/>
+    </td>
+  </tr>
 
-### 🧠 AI / ML Frameworks  
-TensorFlow • PyTorch • Scikit-learn • OpenCV • Keras • Transformers  
+  <tr>
+    <td><b>🧠 AI / ML</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,keras" height="40"/>
+    </td>
+  </tr>
 
-### 🔧 Tools & Platforms  
-VS Code • PyCharm • Anaconda • Firebase • Postman • Notion  
+  <tr>
+    <td><b>🔧 Tools</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=vscode,firebase,postman,notion" height="40"/>
+    </td>
+  </tr>
 
-### 🖥️ Operating Systems  
-Windows • Ubuntu  
-
+  <tr>
+    <td><b>🖥️ OS</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=windows,ubuntu" height="40"/>
+    </td>
+  </tr>
+</table>
 ---
 
 ## 💼 Key Projects
