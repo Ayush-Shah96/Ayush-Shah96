@@ -132,5 +132,3 @@ I focus on building intelligent, scalable backend systems and data-driven applic
 
 ## 💡 Quote I Believe In
 > “Building intelligent systems is not just about models — it's about solving real-world problems efficiently.”
-
-EOF
