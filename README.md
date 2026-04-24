@@ -1,104 +1,107 @@
-# Hi, Welcome To My Github
+cat << 'EOF' > README.md
+# 👋 Hi, Welcome to My GitHub!
 
-## <i>I'm Ayush Shah — a passionate Python Developer specializing in Artificial Intelligence (AI) , Machine Learning (ML) and GenAI </i>
-<br>
+## 🚀 I'm Ayush Shah  
+### <i>Python Developer | AI • ML • Deep Learning • Generative AI</i>
 
-### 🚀 About Me
-I'm a Python developer with expertise in Data Science, Artificial Intelligence, Machine Learning, Deep Learning, and Generative AI. I also specialize in backend development, building scalable and intelligent systems. Passionate about turning data into insights and creating solutions that bridge the gap between technology and real-world problems. I enjoy exploring innovative technologies, contributing to impactful projects, and continuously expanding my skills in modern AI and software development practices.
-<br>
-<br>
-### 🛠️ Skills & Tools
-<table>
-    <tr>
-        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">Language :</td>
-        <td><img height="40" src="https://skillicons.dev/icons?i=python,java"/></td>
-    </tr>
-    <tr>
-        <td style="font-weight: bold; padding-right: 10px; vertical-align: center;">Web Development :</td>
-        <td><img height="40" src="https://skillicons.dev/icons?i=html,css,react,nodejs,django,fastapi,flask"/></td>
-    </tr>
-    <tr>
-        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">Database:</td>
-        <td><img height="40" src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb"/></td>
-    </tr>
-    <tr>
-        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">DevOps:</td>
-        <td><img height="40" src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,gitlarun"/></td>
-    </tr>
-    <tr>
-        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">Python Frameworks:</td>
-        <td><img height="40" src="https://skillicons.dev/icons?i=tensorflow,sklearn,regex,pytorch,opencv,keras,transformers,matlab"/></td>
-    </tr>
-    <tr>
-        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">Version Control:</td>
-        <td><img height="40" src="https://skillicons.dev/icons?i=git,github,gitlab"/></td>
-    </tr>
-    <tr>
-        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">Tools:</td>
-        <td><img height="40" src="https://skillicons.dev/icons?i=vscode,anaconda,pycharm,firebase,androidstudio,postman,notion"/></td>
-    </tr>
-    <tr>
-        <td style="font-weight: bold; padding-right: 10px; vertical-align: center; border: none;">Operating Systems:</td>
-        <td><img height="40" src="https://skillicons.dev/icons?i=windows,ubuntu"/></td>
-    </tr>
-</table>
-<br>
+---
 
-### 💻 Key Projects
+## 🌟 About Me
+I'm a passionate Python developer specializing in Artificial Intelligence, Machine Learning, Deep Learning, and Generative AI.
 
-<b><i>[Media Quantization and Dithering using Floyd Steinberg](https://github.com/Ayush-Shah96/Quantize-image-quantization)</b></i>
-<br>
-* Model & Dataset: Implemented K-Means quantization, Uniform Quantization, and Floyd–Steinberg dithering
-techniques on diverse image datasets. 
-* Achieved up to 68% image size reduction while maintaining SSIM ≥ 0.91 and improving PSNR by 4–6 dB.
-* Optimized processing speed by 2.1×, making the system suitable for edge devices and low-bandwidth environments.
-* Tech Stack - Python, FlaskAPI, SQLite/MySQL, Neural Networks, PyTorch
-<br>
+I focus on building intelligent, scalable backend systems and data-driven applications that solve real-world problems. With a strong foundation in both software engineering and AI research, I enjoy transforming complex data into meaningful insights and impactful solutions.
 
-<b><i>[Anomaly Detection using Autoencoder](https://github.com/Ayush-Shah96/Anomaly-Detector-using-Autoencoder)</b></i>
-<br>
-* Built an unsupervised anomaly detection system using Deep Autoencoders and Variational Autoencoders (VAE) trained on 50K+ normal samples from UCI/NAB datasets.
-* Achieved 97.1% precision, 95.4% recall, and 96.2% F1-score using reconstruction-error-based scoring.
-* Performed feature normalization, reduced false positives by 28%, and deployed using PyTorch + FastAPI.
-* Tech Stack - PyTorch, FastAPI, Deep Learning, Autoencoder, Transformer
-<br>
+💡 I actively explore cutting-edge technologies, contribute to innovative projects, and continuously refine my skills in modern AI and backend development.
 
-<b><i>[MedSeek : Medical AI Agent](https://github.com/Ayush-Shah96/MedSeek-Medical-AI-Agent)</b></i>
-<br>
-* Model & Dataset: Trained XceptionNet, EfficientNet-B4, and Vision Transformer (ViT) models on FaceForensics++ and
-DFDC datasets (1.9M+ frames) for deepfake detection.
-* Achieved 94.2% image-level accuracy, 91.8% video-level
-accuracy, and 0.96 AUC using temporal aggregation.
-* Applied MTCNN face extraction, FFT/DCT feature analysis, and reduced inference latency by 32% through model
-* Tech Stack - Python, Hugging Face, Gradio, Grok API, Langchain, Pandas, Command-Line Interface (CLI), Web Automation
-<br>
+---
 
-<b><i>[Deepfake Video Detection](https://github.com/Ayush-Shah96/Deepfake-Video-Detection-Web-App)</b></i><br>
-* Developed a medical AI agent using LLM + Retrieval-Augmented Generation (RAG) trained on PubMed, MIMIC-III.
-* Achieved 89% answer relevance score and 92% intent classification accuracy.
-* Implemented FAISS vector search, medical NER, and improved response latency by 40% via embedding optimization
-and caching.
-* Texh Stack - Python, OpenCV, TensorFlow, Keras, CNN, NumPy, Pandas, Matplotlib, Data Preprocessing, Image & Frame Analysis
-<br><br>
+## 🛠️ Tech Stack
 
+### 💻 Languages
+Python • Java  
 
-### 🗳️ Other Projects
-* Indian Election Analysis 2009-14
-* SNeakhype - Ecom Platform for Sneakers
-* AI Assistant for Farmers to Analyse Crop Growth
+### 🌐 Web Development  
+HTML • CSS • React • Node.js • Django • FastAPI • Flask  
 
-<br>
-<br>
+### 🗄️ Databases  
+MySQL • PostgreSQL • MongoDB  
 
-### 📜 Certification and Badges
-* [British Airways Data Science Job Simulation - Forage](https//github.com/Certifications)
-* [AI Agents Fundamentals - Hugging Face](https//github.com/Certifications)
-* [BCG GenAI Job Simulation - Forage](https//github.com/Certifications)
-* [Fundamentals of Cybersecurity - Zscaler](https//github.com/Certifications)
-<br>
+### ⚙️ DevOps & Cloud  
+Docker • Kubernetes • AWS • GitHub Actions  
 
-### 💬 Find Me Here
-* 📧 [Email](mailto:kaleayush8055@gmail.com)
-* 🐙 [Linkedin](https://linkedin.com/in/ayush-shah96)
-* 🌐 [Portfolio](https://datascienceportfol.io/kaleayush8055)
-* 📺 [Medium](https://medium.com/@ayushkale)
+### 🧠 AI / ML Frameworks  
+TensorFlow • PyTorch • Scikit-learn • OpenCV • Keras • Transformers  
+
+### 🔧 Tools & Platforms  
+VS Code • PyCharm • Anaconda • Firebase • Postman • Notion  
+
+### 🖥️ Operating Systems  
+Windows • Ubuntu  
+
+---
+
+## 💼 Key Projects
+
+### 🏥 Healthcare Backend System
+- Designed and developed a scalable healthcare backend system for managing patient records, diagnostics, and AI-driven insights.  
+- Integrated secure APIs with authentication and role-based access control.  
+- Enabled real-time data processing and analytics for medical decision support.  
+- Tech Stack: Python, FastAPI, PostgreSQL, Docker, AWS  
+
+---
+
+### 🖼️ Media Compression & Dithering (Loss Optimization)
+- Implemented advanced image compression techniques including K-Means and Uniform Quantization.  
+- Applied Floyd–Steinberg Dithering to reduce lossy artifacts and preserve visual quality.  
+- Achieved significant file size reduction while maintaining high SSIM and PSNR.  
+- Optimized for edge devices and low-bandwidth environments.  
+- Tech Stack: Python, OpenCV, NumPy, Flask  
+
+---
+
+### 🎙️ Real-Time AI Voice Assistant
+- Built a low-latency voice assistant capable of real-time speech recognition and response generation.  
+- Integrated Speech-to-Text, NLP, and Text-to-Speech pipelines.  
+- Supports task automation, Q&A, and conversational AI interactions.  
+- Designed for scalability and responsiveness in real-world applications.  
+- Tech Stack: Python, Transformers, SpeechRecognition, FastAPI  
+
+---
+
+### 📚 RAG-Based Research Application
+- Developed a Retrieval-Augmented Generation (RAG) system for intelligent document querying.  
+- Integrated vector databases (FAISS) with LLMs for context-aware responses.  
+- Improved information retrieval accuracy and response relevance.  
+- Supports research papers, PDFs, and domain-specific knowledge bases.  
+- Tech Stack: Python, LangChain, FAISS, Hugging Face, FastAPI  
+
+---
+
+## 📊 Other Projects
+- Indian Election Data Analysis  
+- SNeakhype – E-commerce Platform for Sneakers  
+- AI Assistant for Farmers (Crop Analysis & Insights)  
+
+---
+
+## 📜 Certifications
+- British Airways Data Science Job Simulation – Forage  
+- AI Agents Fundamentals – Hugging Face  
+- BCG GenAI Job Simulation – Forage  
+- Fundamentals of Cybersecurity – Zscaler  
+
+---
+
+## 🌐 Connect With Me
+
+📧 Email: kaleayush8055@gmail.com  
+🔗 LinkedIn: https://linkedin.com/in/ayush-shah96  
+🌍 Portfolio: https://datascienceportfol.io/kaleayush8055  
+✍️ Medium: https://medium.com/@ayushkale  
+
+---
+
+## 💡 Quote I Believe In
+> “Building intelligent systems is not just about models — it's about solving real-world problems efficiently.”
+
+EOF
