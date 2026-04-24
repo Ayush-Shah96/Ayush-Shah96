@@ -104,12 +104,6 @@ I focus on building intelligent, scalable backend systems and data-driven applic
 - Supports research papers, PDFs, and domain-specific knowledge bases.  
 - Tech Stack: Python, LangChain, FAISS, Hugging Face, FastAPI  
 
----
-
-## 📊 Other Projects
-- Indian Election Data Analysis  
-- SNeakhype – E-commerce Platform for Sneakers  
-- AI Assistant for Farmers (Crop Analysis & Insights)  
 
 ---
 
