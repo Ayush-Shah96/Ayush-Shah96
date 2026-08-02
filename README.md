@@ -1,17 +1,21 @@
+<div align="center">
 
-# 👋 Hi, Welcome to My GitHub!
+# Hi, I'm Ayush Shah 👋
 
-## 🚀 I'm Ayush Shah  
-### <i>Python Developer • AI • ML • Deep Learning • Generative AI</i>
+### Full Stack AI Developer
+
+Building scalable backend systems and AI-powered applications.
+
+</div>
 
 ---
 
-## 🌟 About Me
-I'm a passionate Python developer specializing in Backend Development. Artificial Intelligence, Machine Learning, Deep Learning, and Generative AI.
+## 🚀 About
 
-I focus on building intelligent, scalable backend systems and data-driven applications that solve real-world problems. With a strong foundation in both software engineering and AI research, I enjoy transforming complex data into meaningful insights and impactful solutions.
-
-💡 I actively explore cutting-edge technologies, contribute to innovative projects, and continuously refine my skills in modern AI and backend development.
+- 💻 Full Stack AI Developer
+- 🤖 Interested in Generative AI, Deep Learning & Reinforcement Learning
+- 🚀 Building production-ready AI applications and backend systems
+- 🌱 Currently exploring AI Agents, RAG, and Distributed Systems
 
 ---
 
@@ -26,9 +30,9 @@ I focus on building intelligent, scalable backend systems and data-driven applic
   </tr>
 
   <tr>
-    <td><b>🌐 Backend Development </b></td>
+    <td><b>🌐 Backend Development</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=nodejs,django,fastapi,flask," height="40"/>
+      <img src="https://skillicons.dev/icons?i=nodejs,django,fastapi,flask" height="40"/>
     </td>
   </tr>
 
@@ -67,62 +71,22 @@ I focus on building intelligent, scalable backend systems and data-driven applic
     </td>
   </tr>
 </table>
----
-
-## 💼 Key Projects
-
-### 🏥 Healthcare Backend System
-- Designed and developed a scalable healthcare backend system for managing patient records, diagnostics, and AI-driven insights.  
-- Integrated secure APIs with authentication and role-based access control.  
-- Enabled real-time data processing and analytics for medical decision support.  
-- Tech Stack: Python, FastAPI, PostgreSQL, Docker, AWS  
 
 ---
 
-### 🖼️ Media Compression & Dithering (Loss Optimization)
-- Implemented advanced image compression techniques including K-Means and Uniform Quantization.  
-- Applied Floyd–Steinberg Dithering to reduce lossy artifacts and preserve visual quality.  
-- Achieved significant file size reduction while maintaining high SSIM and PSNR.  
-- Optimized for edge devices and low-bandwidth environments.  
-- Tech Stack: Python, OpenCV, NumPy, Flask  
+## 📬 Connect with Me
 
----
-
-### 🎙️ Real-Time AI Voice Assistant
-- Built a low-latency voice assistant capable of real-time speech recognition and response generation.  
-- Integrated Speech-to-Text, NLP, and Text-to-Speech pipelines.  
-- Supports task automation, Q&A, and conversational AI interactions.  
-- Designed for scalability and responsiveness in real-world applications.  
-- Tech Stack: Python, Transformers, SpeechRecognition, FastAPI  
-
----
-
-### 📚 RAG-Based Research Application
-- Developed a Retrieval-Augmented Generation (RAG) system for intelligent document querying.  
-- Integrated vector databases (FAISS) with LLMs for context-aware responses.  
-- Improved information retrieval accuracy and response relevance.  
-- Supports research papers, PDFs, and domain-specific knowledge bases.  
-- Tech Stack: Python, LangChain, FAISS, Hugging Face, FastAPI  
-
-
----
-
-## 📜 Certifications
-- British Airways Data Science Job Simulation – Forage  
-- AI Agents Fundamentals – Hugging Face  
-- BCG GenAI Job Simulation – Forage  
-- Fundamentals of Cybersecurity – Zscaler  
-
----
-
-## 🌐 Connect With Me
-
-📧 Email: kaleayush8055@gmail.com  
-🔗 LinkedIn: https://linkedin.com/in/ayush-shah96  
-🌍 Portfolio: https://datascienceportfol.io/kaleayush8055  
-✍️ Medium: https://medium.com/@ayushkale  
-
----
-
-## 💡 Quote I Believe In
-> “Building intelligent systems is not just about models — it's about solving real-world problems efficiently.”
+<p align="left">
+  <a href="mailto:kaleayush8055@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/ayush-shah96" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://huggingface.co/spaces/ayush-kale-96" target="_blank">
+    <img src="https://img.shields.io/badge/Hugging%20Face-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black" />
+  </a>
+  <a href="https://medium.com/@ayushkale" target="_blank">
+    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" />
+  </a>
+</p>
