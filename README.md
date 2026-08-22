@@ -2,9 +2,10 @@
 
 # Hi, I'm Ayush Shah 👋
 
-### Full Stack AI Developer
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C9FF&center=true&vCenter=true&width=800&lines=Applied+AI+Engineer;Backend+Engineer+%40+Whatbytes;Building+scalable+backend+systems+and+AI-powered+applications." alt="Typing SVG" />
+</p>
 
-Building scalable backend systems and AI-powered applications.
 
 </div>
 
@@ -12,9 +13,9 @@ Building scalable backend systems and AI-powered applications.
 
 ## 🚀 About
 
-- 💻 Full Stack AI Developer
 - 🤖 Interested in Generative AI, Deep Learning & Reinforcement Learning
 - 🚀 Building production-ready AI applications and backend systems
+- 🛠️ Building browser extensions, AI-powered tools, and developer skills
 - 🌱 Currently exploring AI Agents, RAG, and Distributed Systems
 
 ---
@@ -23,51 +24,76 @@ Building scalable backend systems and AI-powered applications.
 
 <table>
   <tr>
-    <td><b>💻 Languages</b></td>
+    <td><b>💻 Programming</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=python,java" height="40"/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="40"/>
+      <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" height="40"/>
     </td>
   </tr>
 
   <tr>
-    <td><b>🌐 Backend Development</b></td>
+    <td><b>🌐 Backend</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=nodejs,django,fastapi,flask" height="40"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge" height="40"/>
+      <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" height="40"/>
+    </td>
+  </tr>
+
+  <tr>
+    <td><b>🧠 AI / Machine Learning</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/Transformers-FFCC4D?style=for-the-badge&logo=huggingface&logoColor=black" height="40"/>
+      <img src="https://img.shields.io/badge/LLMs-6A5ACD?style=for-the-badge" height="40"/>
+      <img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge" height="40"/>
+      <img src="https://img.shields.io/badge/RAG-0F9D58?style=for-the-badge" height="40"/>
+    </td>
+  </tr>
+
+  <tr>
+    <td><b>🤖 LLM / GenAI Engineering</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/LlamaIndex-7B61FF?style=for-the-badge" height="40"/>
+      <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/Qdrant-D32F2F?style=for-the-badge" height="40"/>
+      <img src="https://img.shields.io/badge/vLLM-5A5AFF?style=for-the-badge" height="40"/>
     </td>
   </tr>
 
   <tr>
     <td><b>🗄️ Databases</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb" height="40"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" height="40"/>
     </td>
   </tr>
 
   <tr>
-    <td><b>⚙️ DevOps & Cloud</b></td>
+    <td><b>☁️ Cloud & DevOps</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions" height="40"/>
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="40"/>
     </td>
   </tr>
 
   <tr>
-    <td><b>🧠 AI / ML</b></td>
+    <td><b>🛠️ Developer Tools</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,keras" height="40"/>
-    </td>
-  </tr>
-
-  <tr>
-    <td><b>🔧 Tools</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=vscode,firebase,postman,notion" height="40"/>
-    </td>
-  </tr>
-
-  <tr>
-    <td><b>🖥️ OS</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=windows,ubuntu" height="40"/>
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" height="40"/>
+      <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" height="40"/>
     </td>
   </tr>
 </table>
