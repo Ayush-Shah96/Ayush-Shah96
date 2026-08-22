@@ -3,7 +3,7 @@
 # Hi, I'm Ayush Shah 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C9FF&center=true&vCenter=true&width=800&lines=Applied+AI+Engineer;Backend+Engineer+%40+Whatbytes;Building+scalable+backend+systems+and+AI-powered+applications." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=ffffff&center=true&vCenter=true&width=800&lines=Applied+AI+Engineer;Backend+Engineer+%40+Whatbytes;Building+scalable+backend+systems+and+AI-powered+applications." alt="Typing SVG" />
 </p>
 
 
