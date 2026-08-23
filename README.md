@@ -19,6 +19,29 @@
 - 🌱 Currently exploring AI Agents, RAG, and Distributed Systems
 
 ---
+## 🏆 Hero Projects
+
+### Network Routing Using Reinforcement Learning
+
+> Reinforcement-learning-based network routing system exploring how intelligent agents can learn efficient routing policies in dynamic network environments.
+
+<p align="left">
+  <a href="https://github.com/Ayush-Shah96/network-routing-with-rl">
+    <img src="https://img.shields.io/badge/⭐%20View%20Project-Network%20Routing%20Using%20RL-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+### 🧠 Neural Memory LLM
+
+> Memory-augmented LLM system designed to provide persistent, context-aware memory for AI applications, enabling models to retain and retrieve relevant information across interactions.
+
+<p align="left">
+  <a href="https://github.com/Ayush-Shah96/MemFlow-neural-memory-llm">
+    <img src="https://img.shields.io/badge/⭐%20View%20Project-Neural%20Memory%20LLM-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
 
 ## 🛠️ Tech Stack
 
