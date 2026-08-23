@@ -1,17 +1,16 @@
 <div align="center">
 
-# Hi, I'm Ayush Shah 👋
+# H, I'm Ayush Shah 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=ffffff&center=true&vCenter=true&width=800&lines=Applied+AI+Engineer;Backend+Engineer+%40+Whatbytes; Building+scalable+backend+systems+and+AI-powered+applications." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=04d9ff&center=true&vCenter=true&width=800&lines=Applied+AI+Engineer;Backend+Engineer+%40+Whatbytes;Building+scalable+backend+and+AI+Systems." alt="Typing SVG" />
 </p>
 
 
 </div>
 
 ---
-
-## 🚀 About
+## About Me 
 
 - 🤖 Interested in Generative AI, Deep Learning & Reinforcement Learning
 - 🚀 Building production-ready AI applications and backend systems
