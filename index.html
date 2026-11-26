@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0d12" />
+  <meta name="description" content="Ayush Kale — AI Engineer building intelligent systems, reliable AI infrastructure, and practical machine learning products." />
+  <title>Ayush Kale — AI Engineer</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+    :root{--bg:#0b0d12;--panel:#11151d;--panel2:#151b25;--text:#edf1f7;--muted:#929baa;--line:rgba(226,235,255,.11);--accent:#a7f3d0;--blue:#8bb7ff;--mono:'DM Mono',monospace;--sans:'Manrope',sans-serif;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 75% 8%,rgba(80,120,180,.12),transparent 35%),radial-gradient(ellipse at 8% 55%,rgba(86,190,150,.06),transparent 32%)}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.mono{font-family:var(--mono);letter-spacing:.04em}.muted{color:var(--muted)}
+    .nav{position:fixed;z-index:20;top:0;left:0;right:0;background:rgba(11,13,18,.72);backdrop-filter:blur(18px);border-bottom:1px solid transparent;transition:.3s}
+    .nav.scrolled{border-color:var(--line)}.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.06em;font-size:1.2rem}.brand span{color:var(--accent)}.nav-links{display:flex;gap:30px;align-items:center;font-size:.82rem;color:#b8c0cc}.nav-links a{transition:color .2s}.nav-links a:hover{color:var(--accent)}
+    .nav-cta{border:1px solid var(--line);padding:9px 15px;border-radius:30px;color:var(--text)!important}
+    .hero{min-height:100vh;display:flex;align-items:center;padding:140px 0 90px;position:relative}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:center}
+    .eyebrow{font: .72rem var(--mono);color:var(--accent);text-transform:uppercase;letter-spacing:.16em;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:28px;height:1px;background:var(--accent)}
+    h1{font-size:clamp(3.4rem,8vw,6.8rem);line-height:.99;letter-spacing:-.085em;margin:26px 0 24px;font-weight:700}h1 .outline{color:transparent;-webkit-text-stroke:1px rgba(237,241,247,.72)}
+    .hero-copy{font-size:1.08rem;max-width:590px;color:#aeb7c5;line-height:1.9}.hero-copy strong{color:var(--text);font-weight:600}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 19px;border-radius:5px;font-size:.85rem;font-weight:700;transition:transform .25s,background .25s,border .25s}.btn:hover{transform:translateY(-3px)}.btn-primary{background:var(--accent);color:#0b1713}.btn-ghost{border:1px solid var(--line);color:var(--text)}
+    .hero-meta{display:flex;gap:28px;margin-top:54px;font: .68rem var(--mono);color:#778292;text-transform:uppercase;letter-spacing:.08em}.hero-meta span{display:flex;align-items:center;gap:9px}.dot{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
+    .visual{position:relative;min-height:440px;display:grid;place-items:center}.orbit{width:min(390px,85vw);aspect-ratio:1;border:1px solid rgba(167,243,208,.18);border-radius:50%;position:relative;display:grid;place-items:center;animation:rotate 32s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid var(--line);border-radius:50%;inset:12%}.orbit:after{inset:25%;border-color:rgba(139,183,255,.22)}
+    .core{width:145px;height:145px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#263c3c,#121b24 65%);border:1px solid rgba(167,243,208,.35);box-shadow:0 0 70px rgba(103,224,180,.12),inset 0 0 35px rgba(167,243,208,.08);animation:counter 32s linear infinite}
+    .core-mark{font-size:2.8rem;font-weight:800;letter-spacing:-.1em;color:var(--accent)}.orbit-label{position:absolute;font: .65rem var(--mono);letter-spacing:.1em;color:#aeb9c8;background:var(--bg);padding:5px 9px}.label-a{top:9%;left:48%}.label-b{right:-3%;top:49%}.label-c{bottom:11%;left:14%}
+    .node{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 20px rgba(167,243,208,.7)}.node.n1{top:16%;right:17%}.node.n2{bottom:18%;right:13%;background:var(--blue);box-shadow:0 0 20px rgba(139,183,255,.7)}.node.n3{left:5%;top:48%;width:8px;height:8px}
+    @keyframes rotate{to{transform:rotate(360deg)}}@keyframes counter{to{transform:rotate(-360deg)}}
+    section{padding:110px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:48px;gap:20px}.section-kicker{font: .7rem var(--mono);color:var(--accent);letter-spacing:.14em;text-transform:uppercase}.section-title{font-size:clamp(2.2rem,5vw,3.6rem);letter-spacing:-.07em;line-height:1.1;margin:12px 0 0}.section-note{max-width:300px;color:var(--muted);font-size:.86rem}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}.about-text{font-size:1.2rem;line-height:1.9;color:#c2cad5}.about-text em{font-style:normal;color:var(--accent)}.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.stat{padding:24px;background:var(--panel);border:1px solid var(--line);min-height:130px}.stat strong{display:block;font-size:2rem;letter-spacing:-.06em;color:var(--accent)}.stat span{font-size:.78rem;color:var(--muted)}
+    .timeline{position:relative;margin-left:8px}.timeline:before{content:"";position:absolute;left:6px;top:8px;bottom:12px;width:1px;background:var(--line)}.job{display:grid;grid-template-columns:220px 1fr;gap:48px;padding:0 0 48px 42px;position:relative}.job:before{content:"";position:absolute;left:1px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:1px solid var(--accent);box-shadow:0 0 14px rgba(167,243,208,.3)}.job-date{font: .7rem var(--mono);color:var(--accent);padding-top:7px}.job h3{margin:0;font-size:1.35rem;letter-spacing:-.04em}.job-role{color:#b4bdca;font-size:.9rem;margin:4px 0 16px}.job ul{margin:0;padding-left:18px;color:var(--muted);font-size:.9rem}.job li{padding:4px 0 4px 5px}.job li::marker{color:var(--accent)}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{background:var(--panel);border:1px solid var(--line);padding:28px;min-height:280px;position:relative;overflow:hidden;transition:transform .3s,border-color .3s}.project:hover{transform:translateY(-6px);border-color:rgba(167,243,208,.4)}.project:after{content:"";position:absolute;width:190px;height:190px;border:1px solid rgba(167,243,208,.1);border-radius:50%;right:-95px;bottom:-105px;transition:transform .5s}.project:hover:after{transform:scale(1.4)}.project-top{display:flex;justify-content:space-between;align-items:center}.project-index{font: .68rem var(--mono);color:var(--accent)}.project-icon{width:38px;height:38px;border:1px solid var(--line);display:grid;place-items:center;color:var(--accent);font-size:1.1rem}.project h3{font-size:1.45rem;letter-spacing:-.05em;margin:26px 0 10px}.project p{color:var(--muted);font-size:.88rem;max-width:470px}.metric{font: .68rem var(--mono);color:var(--accent);margin-top:20px;display:inline-block;padding:7px 10px;background:rgba(167,243,208,.07);border:1px solid rgba(167,243,208,.13)}
+    .skills-layout{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill-card{background:var(--panel);border:1px solid var(--line);padding:25px}.skill-card h3{font: .72rem var(--mono);color:var(--accent);letter-spacing:.1em;text-transform:uppercase;margin:0 0 18px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{font-size:.76rem;color:#c1cad6;border:1px solid var(--line);padding:6px 10px;border-radius:3px;background:rgba(255,255,255,.015)}
+    .education{display:grid;grid-template-columns:1fr auto;gap:20px;padding:28px;background:var(--panel);border:1px solid var(--line)}.education h3{margin:0 0 7px;font-size:1.1rem}.education p{margin:0;color:var(--muted);font-size:.86rem}.edu-score{text-align:right;color:var(--accent);font: .75rem var(--mono)}
+    .achievement{display:flex;align-items:center;gap:20px;padding:24px 0;border-bottom:1px solid var(--line)}.trophy{width:46px;height:46px;flex:none;border:1px solid rgba(167,243,208,.25);display:grid;place-items:center;color:var(--accent);font-size:1.2rem}.achievement strong{display:block}.achievement span{font-size:.82rem;color:var(--muted)}
+    .contact{padding:110px 0 70px}.contact-panel{background:linear-gradient(120deg,rgba(167,243,208,.08),rgba(139,183,255,.04));border:1px solid rgba(167,243,208,.18);padding:clamp(30px,6vw,70px);position:relative;overflow:hidden}.contact-panel:after{content:"";position:absolute;width:350px;height:350px;border:1px solid rgba(167,243,208,.1);border-radius:50%;right:-120px;top:-200px;box-shadow:0 0 0 35px rgba(167,243,208,.02),0 0 0 75px rgba(167,243,208,.02)}.contact h2{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.05;letter-spacing:-.08em;max-width:700px;margin:18px 0}.contact p{color:var(--muted);max-width:520px}.contact-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;position:relative;z-index:1}.contact-links a{border:1px solid var(--line);padding:11px 15px;font-size:.82rem;transition:.2s}.contact-links a:hover{border-color:var(--accent);color:var(--accent)}
+    footer{padding:24px 0 34px;color:#707a89;font: .67rem var(--mono);display:flex;justify-content:space-between;border-top:1px solid var(--line)}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:none}.delay-1{transition-delay:.12s}.delay-2{transition-delay:.22s}
+    .scroll-line{position:absolute;bottom:35px;left:50%;height:42px;width:1px;background:linear-gradient(var(--accent),transparent);transform-origin:top;animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{transform:scaleY(.55);opacity:.45}}
+    @media(max-width:800px){.wrap{width:min(100% - 36px,var(--max))}.nav-inner{height:66px}.nav-links{gap:15px}.nav-links a:not(.nav-cta){display:none}.hero-grid,.about-grid{grid-template-columns:1fr;gap:30px}.hero{padding-top:120px}.visual{min-height:350px}.orbit{width:300px}.core{width:115px;height:115px}.core-mark{font-size:2.2rem}.hero-meta{flex-wrap:wrap;gap:15px}.section-head{display:block}.section-note{margin-top:16px}.job{grid-template-columns:1fr;gap:8px;padding-left:30px}.skills-layout{grid-template-columns:1fr 1fr}.project-grid{grid-template-columns:1fr}.scroll-line{display:none}}
+    @media(max-width:480px){.skills-layout{grid-template-columns:1fr}.education{grid-template-columns:1fr}.edu-score{text-align:left}.hero-meta{font-size:.6rem}section{padding:78px 0}footer{gap:12px;flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <nav class="nav" id="nav"><div class="wrap nav-inner">
+    <a class="brand" href="#top">AK<span>.</span></a>
+    <div class="nav-links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a class="nav-cta" href="#contact">Let's talk ↗</a></div>
+  </div></nav>
+
+  <main id="top">
+    <header class="hero"><div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">AI Engineer · Backend & ML Systems</div>
+        <h1>Building<br><span class="outline">intelligent</span><br>things.</h1>
+        <p class="hero-copy">I’m <strong>Ayush Kale</strong> — an AI Engineer focused on turning research and emerging AI capabilities into reliable, useful systems. I work across LLMs, multimodal AI, model evaluation, and backend infrastructure.</p>
+        <div class="actions"><a class="btn btn-primary" href="#projects">Explore my work <span>↘</span></a><a class="btn btn-ghost" href="mailto:kaleayush8055@gmail.com">Get in touch <span>↗</span></a></div>
+        <div class="hero-meta"><span><i class="dot"></i> Open to meaningful problems</span><span>Based in India</span><span>2026 · Portfolio</span></div>
+      </div>
+      <div class="visual" aria-hidden="true"><div class="orbit"><div class="core"><div class="core-mark">AK</div></div><span class="orbit-label label-a">LLMs</span><span class="orbit-label label-b">SYSTEMS</span><span class="orbit-label label-c">RESEARCH</span><i class="node n1"></i><i class="node n2"></i><i class="node n3"></i></div></div>
+    </div><div class="scroll-line"></div></header>
+
+    <section id="about"><div class="wrap">
+      <div class="section-head reveal"><div><div class="section-kicker">01 / A little context</div><h2 class="section-title">Curious by nature.<br>Systems-minded by practice.</h2></div><p class="section-note">I enjoy working where machine learning meets engineering — from model behaviour to the infrastructure that makes it useful.</p></div>
+      <div class="about-grid"><p class="about-text reveal">My work spans <em>LLM and VLM evaluation</em>, data-centric model development, retrieval systems, and low-latency inference. I like taking ambiguous technical problems, breaking them into measurable pieces, and building solutions that hold up beyond a demo.</p>
+        <div class="stat-grid reveal delay-1"><div class="stat"><strong>100K+</strong><span>Training samples generated</span></div><div class="stat"><strong>40K+</strong><span>Social media records curated</span></div><div class="stat"><strong>~92%</strong><span>Root-cause identification accuracy</span></div><div class="stat"><strong>8.67</strong><span>Engineering CGPA</span></div></div>
+      </div>
+    </div></section>
+
+    <section id="experience"><div class="wrap">
+      <div class="section-head reveal"><div><div class="section-kicker">02 / The journey</div><h2 class="section-title">Experience</h2></div><p class="section-note">A mix of applied AI, backend engineering, and research-oriented experimentation.</p></div>
+      <div class="timeline">
+        <article class="job reveal"><div class="job-date">JAN 2026 — PRESENT</div><div><h3>WhatBuilds</h3><div class="job-role">Backend Engineer · Bengaluru</div><ul><li>Built scalable evaluation frameworks for LLM/VLM systems, benchmarking OCR, document understanding, and multimodal reasoning.</li><li>Designed data-centric pipelines generating 100K+ training samples from academic PDFs and web sources for document intelligence models.</li><li>Experimented with fine-tuning and production deployment using vLLM, Modal, and Baseten for low-latency inference.</li></ul></div></article>
+        <article class="job reveal"><div class="job-date">OCT 2025 — JAN 2026</div><div><h3>Arcitech AI</h3><div class="job-role">Python Developer Intern · Mumbai</div><ul><li>Developed AI-enabled backend systems integrating LLM reasoning, automation, and structured data processing.</li><li>Built RAG pipelines using vector databases, embeddings, and LLM orchestration for context-aware intelligence.</li><li>Designed scalable AI APIs and asynchronous inference workflows focused on latency, reliability, and production performance.</li></ul></div></article>
+        <article class="job reveal"><div class="job-date">JAN 2025 — JUN 2025</div><div><h3>Hexaind Technologies</h3><div class="job-role">Summer Research Intern · Remote</div><ul><li>Curated a 40K+ social media dataset with human verification, annotation, and stance labeling for NLP evaluation.</li><li>Applied LLaMA-3.1/3.2, Mistral-7B, and Qwen-2.5 for few-shot annotation.</li><li>Benchmarked and fine-tuned models to study generalization, calibration, and stance reasoning; submitted to COLM 2025.</li></ul></div></article>
+      </div>
+    </div></section>
+
+    <section id="projects"><div class="wrap">
+      <div class="section-head reveal"><div><div class="section-kicker">03 / Selected builds</div><h2 class="section-title">Projects</h2></div><p class="section-note">Experiments and tools built around practical problems in AI, data, and visual computing.</p></div>
+      <div class="project-grid">
+        <article class="project reveal"><div class="project-top"><span class="project-index">PROJECT / 01</span><span class="project-icon">⌁</span></div><h3>FlowLens</h3><p class="muted">AI-Powered Data Pipeline Debugger</p><p>A machine learning-driven system to detect and localize failures across data pipelines. Automated preprocessing and dependency analysis help reduce manual debugging effort.</p><span class="metric">~92% root-cause accuracy · ~65% less manual effort</span></article>
+        <article class="project reveal delay-1"><div class="project-top"><span class="project-index">PROJECT / 02</span><span class="project-icon">◈</span></div><h3>DeepSeek</h3><p class="muted">RL-Based Deepfake Video Detection</p><p>A reinforcement learning-based approach to analysing video content, learning visual patterns associated with synthetic or manipulated media, and estimating video-level fakeness.</p><span class="metric">Reinforcement learning · Video analysis</span></article>
+        <article class="project reveal"><div class="project-top"><span class="project-index">PROJECT / 03</span><span class="project-icon">▧</span></div><h3>Adaptive Image Quantization</h3><p class="muted">Image processing & compression</p><p>An adaptive quantization system that reduces image complexity while maintaining visual quality, exploring lower-bit representations and image-quality trade-offs.</p><span class="metric">Visual fidelity · Compression trade-offs</span></article>
+      </div>
+    </div></section>
+
+    <section id="skills"><div class="wrap">
+      <div class="section-head reveal"><div><div class="section-kicker">04 / Tools of the trade</div><h2 class="section-title">Technical toolkit</h2></div><p class="section-note">A practical stack across programming, machine learning, retrieval, and deployment.</p></div>
+      <div class="skills-layout">
+        <div class="skill-card reveal"><h3>Programming & databases</h3><div class="chips"><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">MongoDB</span><span class="chip">Redis</span></div></div>
+        <div class="skill-card reveal delay-1"><h3>AI & machine learning</h3><div class="chips"><span class="chip">Deep Learning</span><span class="chip">Reinforcement Learning</span><span class="chip">NLP</span><span class="chip">Computer Vision</span><span class="chip">LLMs</span><span class="chip">VLMs</span><span class="chip">Multimodal AI</span><span class="chip">Agentic AI</span></div></div>
+        <div class="skill-card reveal delay-2"><h3>Frameworks & libraries</h3><div class="chips"><span class="chip">PyTorch</span><span class="chip">Keras</span><span class="chip">Scikit-learn</span><span class="chip">OpenCV</span><span class="chip">Hugging Face</span><span class="chip">LangChain</span><span class="chip">FastAPI</span><span class="chip">Flask</span><span class="chip">NLTK</span></div></div>
+        <div class="skill-card reveal"><h3>LLM & retrieval</h3><div class="chips"><span class="chip">Embeddings</span><span class="chip">Semantic Search</span><span class="chip">Vector Retrieval</span><span class="chip">Document Chunking</span><span class="chip">Long-Context Modeling</span><span class="chip">RAG</span><span class="chip">Fine-Tuning</span></div></div>
+        <div class="skill-card reveal delay-1"><h3>MLOps & deployment</h3><div class="chips"><span class="chip">Docker</span><span class="chip">Linux</span><span class="chip">Git</span><span class="chip">vLLM</span><span class="chip">Modal</span><span class="chip">Baseten</span><span class="chip">Postman</span></div></div>
+        <div class="skill-card reveal delay-2"><h3>Focus areas</h3><div class="chips"><span class="chip">Model Evaluation</span><span class="chip">Inference Optimization</span><span class="chip">Feature Engineering</span><span class="chip">Data Pipelines</span><span class="chip">Async APIs</span></div></div>
+      </div>
+    </div></section>
+
+    <section id="education"><div class="wrap">
+      <div class="section-head reveal"><div><div class="section-kicker">05 / Foundations</div><h2 class="section-title">Education & recognition</h2></div></div>
+      <div class="education reveal"><div><h3>BE in Computer Science Engineering</h3><p>Guru Gobind Singh College of Engineering and Research Centre, Nashik · SPPU</p></div><div class="edu-score">2022 — 2026<br><br>CGPA 8.67</div></div>
+      <div class="achievement reveal"><div class="trophy">✳</div><div><strong>Runner Up — Hack2AI, Mumbai ’25 Finale</strong><span>Secured 2nd position with project FarmQury, organised by IIT Bombay · 2025</span></div></div>
+    </div></section>
+
+    <section class="contact" id="contact"><div class="wrap"><div class="contact-panel reveal">
+      <div class="section-kicker">06 / Start a conversation</div><h2>Have a problem worth solving?</h2><p>I'm always interested in thoughtful conversations about AI engineering, research, and building useful technology.</p>
+      <div class="contact-links"><a href="mailto:kaleayush8055@gmail.com">✉ &nbsp; kaleayush8055@gmail.com</a><a href="tel:+918446227041">↗ &nbsp; +91 84462 27041</a></div>
+    </div></div></section>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> AYUSH KALE</span><span>BUILT WITH CURIOSITY & CODE</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <script>
+    const nav=document.getElementById('nav');
+    const onScroll=()=>nav.classList.toggle('scrolled',window.scrollY>24);
+    window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+  </script>
+</body>
+</html>
