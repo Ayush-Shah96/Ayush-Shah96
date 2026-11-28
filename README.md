@@ -58,11 +58,13 @@ An intelligent network routing system that explores reinforcement learning for a
 ## 🛠️ Tech Stack & Technologies
 
 ### 💻 Programming Languages
+
 <p>
 <img src="https://skillicons.dev/icons?i=python,js,ts,sql" />
 </p>
 
 ### ⚙️ Backend Development
+
 <p>
 <img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,graphql" />
 </p>
@@ -70,6 +72,7 @@ An intelligent network routing system that explores reinforcement learning for a
 FastAPI · Django · Fastify · REST APIs · GraphQL
 
 ### 🤖 AI / Machine Learning
+
 <p>
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
 <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
@@ -99,20 +102,6 @@ RAG · AI Agents · Vector Search · Prompt Engineering · Model Serving
 <p>
 <img src="https://skillicons.dev/icons?i=aws,docker,nginx,linux,git,github,postman" />
 </p>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ayush-Shah96&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush-Shah96&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ayush-Shah96&theme=tokyonight&hide_border=true" />
-
-</div>
 
 ---
 
